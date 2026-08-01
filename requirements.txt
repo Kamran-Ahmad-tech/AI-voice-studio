@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+torchaudio==2.5.1
+gradio
+TTS
+yt-dlp
+edge-tts
+pydub
+transliterate
+soundfile
+numpy
+scipy
+tomli_w
+transformers
+rvc-python

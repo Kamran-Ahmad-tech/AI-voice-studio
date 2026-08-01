@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  voice-studio:
+    build: .
+    container_name: advanced_voice_studio
+    ports:
+      - "7860:7860"
+    shm_size: '2gb'
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # 🔥 VOLUMES: Taake container delete ya stop hone par user ka data zaye na ho
+      - ./saved_voices:/app/saved_voices
+      - ./training_data:/app/training_data
+      - ./rvc_models:/app/rvc_models
+      - ./hf_cache:/app/hf_cache
+      - ./app.py:/app/app.py
+    restart: unless-stopped

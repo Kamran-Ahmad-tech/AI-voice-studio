@@ -1,0 +1,8 @@
+hf_cache/
+rvc_models/
+saved_voices/
+temp/
+__pycache__/
+*.wav
+*.mp4
+.env
